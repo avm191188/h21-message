@@ -1,0 +1,34 @@
+{
+  "language": "H-21",
+  "pages": 12,
+  "page_size": [
+    271,
+    181
+  ],
+  "bits_per_page": 49051,
+  "repeats_in_symbol_file": 3,
+  "symbols_total": 1769889,
+  "radio_transmission_time_hours": 5.806988995156192,
+  "physical_layer": {
+    "hydrogen_line_hz": 1420405751.768,
+    "carrier_hz": 1597956470.7389998,
+    "carrier_ratio_to_hydrogen": "9/8",
+    "bit_duration_s": 0.011811565800206845,
+    "bit_duration_in_hydrogen_periods": 16777216,
+    "fsk_shift_hz": 84.66278027105331,
+    "symbol_0": "f_carrier",
+    "symbol_1": "f_carrier + fsk_shift",
+    "symbol_gap": "carrier off",
+    "frequency_reference_frame": "barycentre of the Solar System (Doppler of Earth's rotation and orbit pre-compensated)",
+    "polarization": "circular (right-hand)"
+  },
+  "wav_audio_model": {
+    "sample_rate": 16000,
+    "bit_rate": 1000,
+    "f0_hz": 2000.0,
+    "f1_hz": 3000.0,
+    "repeats": 1,
+    "duration_s": 589.963,
+    "note": "Звуковая модель сигнала с ускоренной скоростью; реальные параметры — в physical_layer."
+  }
+}

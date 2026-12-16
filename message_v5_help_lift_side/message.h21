@@ -1,0 +1,170 @@
+# ============================================================
+# Послание Н-21: «Мы — люди Земли. Просим выйти на связь и помочь»
+# Блок 1 (стр. 1–3): мы разумны — счёт, арифметика, логика
+# Блок 2 (стр. 4–10): единицы, химия жизни, кто мы и где мы
+# Блок 3 (стр. 11–12): просьба о помощи, мы не угроза, как ответить
+# ============================================================
+PAGE
+# Счёт: n квадратиков = число n в двоичной записи
+_ EQ #0
+DOT*1 EQ #1
+DOT*2 EQ #2
+DOT*3 EQ #3
+DOT*4 EQ #4
+DOT*5 EQ #5
+DOT*6 EQ #6
+DOT*7 EQ #7
+DOT*8 EQ #8
+DOT*9 EQ #9
+DOT*10 EQ #10
+DOT*11 EQ #11
+DOT*12 EQ #12
+DOT*13 EQ #13
+DOT*14 EQ #14
+DOT*15 EQ #15
+DOT*16 EQ #16
+DOT*17 EQ #17
+DOT*18 EQ #18
+DOT*19 EQ #19
+DOT*20 EQ #20
+PAGE
+# Действия, затем «да/нет», затем неизвестное и дроби
+#1 PLUS #1 EQ #2
+#2 PLUS #3 EQ #5
+#7 PLUS #6 EQ #13
+#5 MINUS #3 EQ #2
+#13 MINUS #6 EQ #7
+#3 TIMES #4 EQ #12
+#7 TIMES #6 EQ #42
+#12 DIV #4 EQ #3
+#42 DIV #6 EQ #7
+#2 POW #3 EQ #8
+#2 POW #10 EQ #1024
+.
+#2 PLUS #2 EQ #4 _ YES
+#2 PLUS #2 EQ #5 _ NO
+#2 PLUS #2 NEQ #5 _ YES
+#3 LT #5 _ YES
+#5 LT #3 _ NO
+#5 GT #3 _ YES
+.
+#2 PLUS Q EQ #5 _ Q EQ #3
+#3 TIMES Q EQ #12 _ Q EQ #4
+.
+#1 DIV #2 EQ 0b0.1
+#3 DIV #4 EQ 0b0.11
+#5 DIV #4 EQ 0b1.01
+#1 DIV #3 APPROX 0b0.0101010101
+#3 MINUS #5 EQ MINUS #2
+PAGE
+# Простые числа; разложение на множители (подсказка: 49051 = 181 × 271 — размер этой страницы)
+#2 _ #3 _ #5 _ #7 _ #11 _ #13 _ #17 _ #19 _ #23
+#29 _ #31 _ #37 _ #41 _ #43 _ #47
+#53 _ #59 _ #61 _ #67 _ #71 _ #73
+#79 _ #83 _ #89 _ #97 _ #101
+#103 _ #107 _ #109 _ #113 _ #127
+#131 _ #137 _ #139 _ #149 _ #151
+.
+#6 EQ #2 TIMES #3
+#15 EQ #3 TIMES #5
+#91 EQ #7 TIMES #13
+#49051 EQ #181 TIMES #271
+.
+#1000000 APPROX ~1e6
+#1000 APPROX ~1000/4
+#1000000 APPROX ~1e6/4
+PAGE
+# Водород: переход спинов, излучённая волна. Её длина — LEN, её период — TIM
+FIG hydrogen 12
+HYD TIMES TIM EQ #1
+LEN DIV TIM EQ HYD TIMES LEN
+.
+# Сигнал: несущая = 9/8 частоты водорода; длительность одной двоичной цифры = 2^24 TIM
+SIGNAL EQ #9 DIV #8 TIMES HYD
+B0 _ B1 EQ #2 POW #24 TIMES TIM
+B1 MINUS B0 EQ HYD DIV #2 POW #24
+PAGE
+# Атомы: номер элемента = число электронов. Затем состав частей ДНК
+FIG atoms 7
+ELEM #1 EQ HYD
+.
+A EQ #5 ELEM #1 PLUS #5 ELEM #6 PLUS #5 ELEM #7
+T EQ #6 ELEM #1 PLUS #5 ELEM #6 PLUS #2 ELEM #7 PLUS #2 ELEM #8
+G EQ #5 ELEM #1 PLUS #5 ELEM #6 PLUS #5 ELEM #7 PLUS #1 ELEM #8
+C EQ #5 ELEM #1 PLUS #4 ELEM #6 PLUS #3 ELEM #7 PLUS #1 ELEM #8
+SUGAR EQ #10 ELEM #1 PLUS #5 ELEM #6 PLUS #4 ELEM #8
+PHOS EQ #4 ELEM #8 PLUS #1 ELEM #15
+.
+DNA EQ PHOS PLUS SUGAR PLUS A _ T _ G _ C
+PAGE
+# Двойная спираль; пары A–T и G–C; длина генома человека (T2T-CHM13)
+FIG dna 14
+A PLUS T _ G PLUS C _ YES
+A PLUS G _ T PLUS C _ NO
+HUMAN DNA APPROX #3054815472 TIMES A _ T _ G _ C
+PAGE
+# Человек, его рост, численность человечества (ООН, 2024)
+FIG human 16
+#7 TIMES LEN LT HUMAN LT #9 TIMES LEN
+WE APPROX #8200000000 TIMES HUMAN
+WE ARROW SIGNAL ARROW YOU
+PAGE
+# Звезда, 8 планет, мы на третьей. Расстояние Земля–Солнце, год, размеры
+FIG solar 12
+STAR _ PLANET TIMES #8
+EARTH EQ PLANET #3 _ WE
+EARTH ARROW STAR APPROX ~7.087893e+11 LEN
+YEAR APPROX ~4.482538e+16 TIM
+STAR APPROX ~6.592403e+09 LEN
+EARTH APPROX ~6.043746e+07 LEN
+PAGE
+# Карта 13 пульсаров (проекция на плоскость Галактики), вправо — центр Галактики
+FIG pulsars 26
+STAR ARROW CENTER APPROX ~1.195610e+21/8 LEN
+PAGE
+# Для каждого пульсара: номер, период в TIM; расстояние и высота над плоскостью Галактики в LEN
+#1 PULSAR #8177918 TIM
+_ ~2.292243e+19/8 LEN _ MINUS ~1.532721e+19/8 LEN
+#2 PULSAR #4349061 TIM
+_ ~1.593561e+20/8 LEN _ MINUS ~2.576601e+19/8 LEN
+#3 PULSAR #23369836 TIM
+_ ~1.081867e+20/8 LEN _ ~8.419641e+19/8 LEN
+#4 PULSAR #7332425 TIM
+_ ~1.608181e+20/8 LEN _ ~1.044761e+20/8 LEN
+#5 PULSAR #5110518 TIM
+_ ~2.631569e+20/8 LEN _ ~7.452655e+19/8 LEN
+#6 PULSAR #6564606 TIM
+_ ~1.081867e+20/8 LEN _ ~3.915396e+19/8 LEN
+#7 PULSAR #6491448 TIM
+_ ~1.637421e+20/8 LEN _ ~6.977694e+19/8 LEN
+#8 PULSAR #11537669 TIM
+_ ~9.064293e+19/8 LEN _ ~9.511425e+18/8 LEN
+#9 PULSAR #5787508 TIM
+_ ~5.774832e+19/8 LEN _ ~9.212672e+18/8 LEN
+#10 PULSAR #7616358 TIM
+_ ~1.754379e+20/8 LEN _ ~9.366397e+18/8 LEN
+#11 PULSAR #4186089 TIM
+_ ~1.666660e+20/8 LEN _ MINUS ~5.589688e+19/8 LEN
+#12 PULSAR #2212717 TIM
+_ ~2.192974e+20/8 LEN _ MINUS ~1.108428e+18/8 LEN
+#13 PULSAR #22800955 TIM
+_ ~7.748509e+19/8 LEN _ MINUS ~5.193161e+19/8 LEN
+PAGE
+# Обмен сигналами; просим помощи. Мы не угроза для вас
+FIG lift_side 10
+FIG contact 16
+YOU HELP WE Q
+WE DANGER YOU _ NO
+WE HELP YOU _ YES
+PAGE
+# Как ответить: тот же язык, та же частота; мы ждём
+YOU SIGNAL ARROW EARTH Q
+SIGNAL EQ #9 DIV #8 TIMES HYD
+B0 _ B1 EQ #2 POW #24 TIMES TIM
+.
+YOU SIGNAL EQ #181 TIMES #271 _ YES
+YOU SIGNAL EQ Q _ YES
+.
+WE ARROW SIGNAL ARROW YOU
+YOU ARROW SIGNAL ARROW WE _ Q
+YOU HELP WE Q

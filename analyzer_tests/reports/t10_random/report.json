@@ -1,0 +1,593 @@
+{
+ "source": "/tmp/claude-0/final3/analyzer_tests/signals/t10_random.bin",
+ "notes": [
+  "Двоичный файл: 4096 байт = 32768 бит (старший бит первым)"
+ ],
+ "findings": [
+  {
+   "level": "умеренная",
+   "topic": "числа",
+   "text": "12-битные слова: константа — 2718 ≈ e ×1000. Начало: [1012, 2683, 4038, 1204, 3217, 2485, 2904, 3627, 3554, 2196]"
+  },
+  {
+   "level": "умеренная",
+   "topic": "числа",
+   "text": "12-битные слова: константа — 1836 ≈ mp/me (масса протона / масса электрона). Начало: [1012, 2683, 4038, 1204, 3217, 2485, 2904, 3627, 3554, 2196]"
+  },
+  {
+   "level": "умеренная",
+   "topic": "иерархия",
+   "text": "Грамматика Re-Pair: 300 правил, глубина вложенности 11 (у перемешанного потока 7); после сжатия 2688 символов против 2680 — повторяющиеся «слова» вложены друг в друга."
+  },
+  {
+   "level": "информация",
+   "topic": "ограничение",
+   "text": "Расшифровать произвольный сигнал невозможно гарантированно: он может быть зашифрован, сжат, аналоговым или бессмысленным. Ниже — что удалось установить объективно, с оценкой вероятности случайного совпадения."
+  },
+  {
+   "level": "информация",
+   "topic": "энтропия",
+   "text": "Энтропия 1.000 из 1.000 бит/символ; учёт предыдущих символов почти не снижает её (0.997) — по коротким контекстам поток неотличим от случайного."
+  }
+ ],
+ "sections": {
+  "symbols": {
+   "length": 32768,
+   "alphabet": [
+    "0",
+    "1"
+   ],
+   "counts": [
+    16348,
+    16420
+   ],
+   "entropy_bits_per_symbol": 1.0,
+   "entropy_max": 1.0,
+   "block_entropies": [
+    1.0,
+    2.0,
+    2.9999,
+    3.9998,
+    4.9995,
+    5.999,
+    6.9976,
+    7.995
+   ],
+   "entropy_rate_estimates": [
+    1.0,
+    1.0,
+    0.9999,
+    0.9998,
+    0.9997,
+    0.9995,
+    0.9986,
+    0.9974
+   ],
+   "compression": {
+    "zlib": 0.1623,
+    "zlib_перемешано": 0.163,
+    "bz2": 0.1573,
+    "bz2_перемешано": 0.1576,
+    "lzma": 0.1501,
+    "lzma_перемешано": 0.1499
+   },
+   "autocorrelation": [
+    {
+     "lag": 8755,
+     "match": 0.5118,
+     "z": 3.7
+    },
+    {
+     "lag": 10753,
+     "match": 0.5122,
+     "z": 3.6
+    },
+    {
+     "lag": 6996,
+     "match": 0.5112,
+     "z": 3.6
+    },
+    {
+     "lag": 13093,
+     "match": 0.5127,
+     "z": 3.6
+    },
+    {
+     "lag": 14266,
+     "match": 0.5128,
+     "z": 3.5
+    },
+    {
+     "lag": 13703,
+     "match": 0.5124,
+     "z": 3.4
+    },
+    {
+     "lag": 3948,
+     "match": 0.5098,
+     "z": 3.3
+    },
+    {
+     "lag": 1294,
+     "match": 0.5093,
+     "z": 3.3
+    }
+   ],
+   "delimiters": [
+    {
+     "what": "серии символа 0 длиной ≥ 12",
+     "blocks": 2,
+     "common_lengths": [
+      [
+       24093,
+       1
+      ],
+      [
+       8663,
+       1
+      ]
+     ]
+    },
+    {
+     "what": "серии символа 1 длиной ≥ 13",
+     "blocks": 2,
+     "common_lengths": [
+      [
+       11944,
+       1
+      ],
+      [
+       20811,
+       1
+      ]
+     ]
+    },
+    {
+     "what": "серии символа 0 длиной ≥ 11",
+     "blocks": 6,
+     "common_lengths": [
+      [
+       12230,
+       1
+      ],
+      [
+       11852,
+       1
+      ],
+      [
+       4522,
+       1
+      ],
+      [
+       145,
+       1
+      ],
+      [
+       2839,
+       1
+      ]
+     ]
+    }
+   ],
+   "number_streams": {
+    "длины серий символа 0": {
+     "count": 8199,
+     "preview": [
+      1,
+      3,
+      3,
+      1,
+      2,
+      1,
+      2,
+      1,
+      3,
+      2,
+      2,
+      1,
+      1,
+      2,
+      2,
+      2,
+      3,
+      2,
+      1,
+      1
+     ],
+     "findings": []
+    },
+    "длины серий символа 1": {
+     "count": 8199,
+     "preview": [
+      1,
+      3,
+      6,
+      1,
+      1,
+      1,
+      4,
+      8,
+      2,
+      1,
+      1,
+      2,
+      1,
+      2,
+      1,
+      1,
+      2,
+      2,
+      2,
+      1
+     ],
+     "findings": []
+    },
+    "длины блоков (серии символа 0 длиной ≥ 11)": {
+     "count": 6,
+     "preview": [
+      12230,
+      11852,
+      4522,
+      145,
+      2839,
+      1124
+     ],
+     "findings": []
+    }
+   },
+   "arithmetic_relations": [],
+   "rasters": [
+    {
+     "width": 3999,
+     "height": 8,
+     "score": 0.509806022934305,
+     "z": 3.2805049473392396,
+     "why": "период автокорреляции",
+     "semiprime": false,
+     "exact": false,
+     "source": "весь поток",
+     "image": "symbols_raster_0_3999x8.png"
+    },
+    {
+     "width": 1294,
+     "height": 25,
+     "score": 0.5089193714580114,
+     "z": 3.1428195772236522,
+     "why": "период автокорреляции",
+     "semiprime": false,
+     "exact": false,
+     "source": "весь поток",
+     "image": "symbols_raster_1_1294x25.png"
+    },
+    {
+     "width": 3948,
+     "height": 8,
+     "score": 0.5090461716601534,
+     "z": 3.0068828248374633,
+     "why": "период автокорреляции",
+     "semiprime": false,
+     "exact": false,
+     "source": "весь поток",
+     "image": "symbols_raster_2_3948x8.png"
+    },
+    {
+     "width": 1294,
+     "height": 18,
+     "score": 0.5130011819256296,
+     "z": 3.852213691094365,
+     "why": "период автокорреляции",
+     "semiprime": false,
+     "exact": false,
+     "source": "блок длиной 24093",
+     "image": "symbols_raster_3_1294x18.png"
+    },
+    {
+     "width": 3999,
+     "height": 6,
+     "score": 0.51167791947987,
+     "z": 3.298421084075094,
+     "why": "период автокорреляции",
+     "semiprime": false,
+     "exact": false,
+     "source": "блок длиной 24093",
+     "image": "symbols_raster_4_3999x6.png"
+    },
+    {
+     "width": 2025,
+     "height": 11,
+     "score": 0.5108641975308642,
+     "z": 3.0877978156885386,
+     "why": "период автокорреляции",
+     "semiprime": false,
+     "exact": false,
+     "source": "блок длиной 24093",
+     "image": "symbols_raster_5_2025x11.png"
+    }
+   ],
+   "word_lengths": [
+    {
+     "w": 12,
+     "offset": 9,
+     "H": 10.7999,
+     "H_shuffled": 10.8453,
+     "gain_bits_per_word": 0.0454,
+     "gain_per_bit": 0.0038
+    },
+    {
+     "w": 11,
+     "offset": 1,
+     "H": 10.409,
+     "H_shuffled": 10.4457,
+     "gain_bits_per_word": 0.0367,
+     "gain_per_bit": 0.0033
+    },
+    {
+     "w": 13,
+     "offset": 5,
+     "H": 10.9778,
+     "H_shuffled": 11.0037,
+     "gain_bits_per_word": 0.0259,
+     "gain_per_bit": 0.002
+    },
+    {
+     "w": 10,
+     "offset": 7,
+     "H": 9.7414,
+     "H_shuffled": 9.7557,
+     "gain_bits_per_word": 0.0143,
+     "gain_per_bit": 0.0014
+    },
+    {
+     "w": 14,
+     "offset": 13,
+     "H": 11.0415,
+     "H_shuffled": 11.0575,
+     "gain_bits_per_word": 0.016,
+     "gain_per_bit": 0.0011
+    },
+    {
+     "w": 16,
+     "offset": 2,
+     "H": 10.9524,
+     "H_shuffled": 10.9688,
+     "gain_bits_per_word": 0.0164,
+     "gain_per_bit": 0.001
+    }
+   ],
+   "text_candidates": [
+    {
+     "w": 7,
+     "offset": 6,
+     "msb_first": false,
+     "printable": 0.7790598290598291,
+     "letters": 0.4181623931623932,
+     "utf8": true,
+     "preview": "c/Jw·&ZLDY5k8TwQHbUtQ69··XC··K},G·Q·Z·+AlA·X3@;/dc··Kv ·2mZ·Gl2M8[9x1uS%·yf·O·,9{9t7·,p···gww _^·T···d· V··M,,TY55L`}jDn^·%xb8Um··&·4·WA0<:]\"(··pL·2s)9au·u\"·A··"
+    },
+    {
+     "w": 7,
+     "offset": 2,
+     "msb_first": false,
+     "printable": 0.7705128205128206,
+     "letters": 0.425,
+     "utf8": true,
+     "preview": "8|%y~c$KI·[6·Gz··)\\J·j·WC·;xP3YOuX·Z#[0·H·(·;·8wE<|?2i·t/V-[rH-V·7···V>Z4·o<sIA·7·G~&A·Ns#q|~·tk·@··QC,·d··QIEE·[VF·\\/Mhm{S·/·WZ-Qc·AFs··F'W+····N· 6···\\~R.D··@"
+    },
+    {
+     "w": 7,
+     "offset": 3,
+     "msb_first": false,
+     "printable": 0.7668803418803419,
+     "letters": 0.425,
+     "utf8": true,
+     "preview": "·~R<·1Re$L-[F#=·E·.%·5KkaA·<hYlg:,·mQ-X·d··A··\\{\"·~·Y4·z·kV-9d·kD[MC·+·-ZH7^yd`J[O#?S`·gyQ8>?·zu· EIh!V·2MIhdb\"M-+c·nW&tv})B·F+mVh1J c9··cSk·BB··g···OJ·.?)·\"·· "
+    }
+   ],
+   "constants_bits": [],
+   "numeric_words": [],
+   "word_numbers": {
+    "w": 12,
+    "preview": [
+     1012,
+     2683,
+     4038,
+     1204,
+     3217,
+     2485,
+     2904,
+     3627,
+     3554,
+     2196,
+     1876,
+     3013,
+     1747,
+     2785,
+     3099,
+     2168,
+     1485,
+     892,
+     3441,
+     2705
+    ],
+    "findings": [
+     {
+      "source": "12-битные слова",
+      "kind": "константа",
+      "detail": "2718 ≈ e ×1000",
+      "length": 1,
+      "values_preview": [
+       2718.0
+      ]
+     },
+     {
+      "source": "12-битные слова",
+      "kind": "константа",
+      "detail": "1836 ≈ mp/me (масса протона / масса электрона)",
+      "length": 1,
+      "values_preview": [
+       1836.0
+      ]
+     }
+    ]
+   },
+   "repair": {
+    "input_len": 20000,
+    "final_len": 2688,
+    "rules": 300,
+    "max_depth": 11,
+    "top_rules": [
+     {
+      "rule": 21,
+      "depth": 4,
+      "expansion_len": 6,
+      "uses_at_top": 47,
+      "expansion_preview": [
+       0,
+       1,
+       0,
+       0,
+       1,
+       1
+      ]
+     },
+     {
+      "rule": 20,
+      "depth": 4,
+      "expansion_len": 6,
+      "uses_at_top": 41,
+      "expansion_preview": [
+       0,
+       1,
+       0,
+       1,
+       1,
+       1
+      ]
+     },
+     {
+      "rule": 16,
+      "depth": 3,
+      "expansion_len": 5,
+      "uses_at_top": 49,
+      "expansion_preview": [
+       0,
+       1,
+       0,
+       0,
+       1
+      ]
+     },
+     {
+      "rule": 13,
+      "depth": 4,
+      "expansion_len": 5,
+      "uses_at_top": 48,
+      "expansion_preview": [
+       0,
+       0,
+       1,
+       1,
+       1
+      ]
+     },
+     {
+      "rule": 7,
+      "depth": 4,
+      "expansion_len": 5,
+      "uses_at_top": 47,
+      "expansion_preview": [
+       0,
+       1,
+       1,
+       1,
+       1
+      ]
+     },
+     {
+      "rule": 11,
+      "depth": 5,
+      "expansion_len": 6,
+      "uses_at_top": 39,
+      "expansion_preview": [
+       0,
+       1,
+       1,
+       1,
+       1,
+       1
+      ]
+     },
+     {
+      "rule": 14,
+      "depth": 3,
+      "expansion_len": 5,
+      "uses_at_top": 45,
+      "expansion_preview": [
+       0,
+       1,
+       0,
+       1,
+       1
+      ]
+     },
+     {
+      "rule": 31,
+      "depth": 5,
+      "expansion_len": 7,
+      "uses_at_top": 32,
+      "expansion_preview": [
+       0,
+       1,
+       0,
+       1,
+       1,
+       1,
+       1
+      ]
+     },
+     {
+      "rule": 30,
+      "depth": 3,
+      "expansion_len": 7,
+      "uses_at_top": 31,
+      "expansion_preview": [
+       0,
+       1,
+       0,
+       1,
+       0,
+       1,
+       1
+      ]
+     },
+     {
+      "rule": 5,
+      "depth": 3,
+      "expansion_len": 4,
+      "uses_at_top": 53,
+      "expansion_preview": [
+       0,
+       1,
+       1,
+       1
+      ]
+     }
+    ]
+   },
+   "repair_shuffled": {
+    "final_len": 2680,
+    "rules": 300,
+    "max_depth": 7
+   }
+  }
+ },
+ "images": [
+  "symbols_symbols.png",
+  "symbols_raster_0_3999x8.png",
+  "symbols_raster_1_1294x25.png",
+  "symbols_raster_2_3948x8.png",
+  "symbols_raster_3_1294x18.png",
+  "symbols_raster_4_3999x6.png",
+  "symbols_raster_5_2025x11.png"
+ ]
+}

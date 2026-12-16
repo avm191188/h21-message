@@ -1,0 +1,164 @@
+[
+ {
+  "file": "t1_h21_reply.wav",
+  "ok": true,
+  "checks": [
+   [
+    "расшифровано как Н-21",
+    true
+   ],
+   [
+    "текст совпал с отправленным полностью",
+    true
+   ]
+  ],
+  "seconds": 33.5
+ },
+ {
+  "file": "t2_ook_primes_raster.cf32",
+  "ok": true,
+  "checks": [
+   [
+    "модуляция OOK",
+    true
+   ],
+   [
+    "маяк из простых чисел",
+    true
+   ],
+   [
+    "блоки 2419 = 41 × 59",
+    true
+   ],
+   [
+    "растр шириной 41",
+    true
+   ],
+   [
+    "дрейф ≈ 2,5 Гц/с",
+    true
+   ]
+  ],
+  "seconds": 2.2
+ },
+ {
+  "file": "t3_dbpsk_text.cs16",
+  "ok": true,
+  "checks": [
+   [
+    "модуляция 2-PSK",
+    true
+   ],
+   [
+    "текст прочитан",
+    true
+   ],
+   [
+    "цифры π в тексте",
+    true
+   ],
+   [
+    "простые числа в тексте",
+    true
+   ]
+  ],
+  "seconds": 4.1
+ },
+ {
+  "file": "t4_4fsk_fibonacci.wav",
+  "ok": true,
+  "checks": [
+   [
+    "модуляция 4-FSK",
+    true
+   ],
+   [
+    "числа Фибоначчи в 16-битных словах",
+    true
+   ]
+  ],
+  "seconds": 1.4
+ },
+ {
+  "file": "t5_raster.bin",
+  "ok": true,
+  "checks": [
+   [
+    "растр шириной 41",
+    true
+   ]
+  ],
+  "seconds": 0.7
+ },
+ {
+  "file": "t6_unary_math_pi.txt",
+  "ok": true,
+  "checks": [
+   [
+    "отношение a + b = c",
+    true
+   ],
+   [
+    "52 бита π",
+    true
+   ]
+  ],
+  "seconds": 1.1
+ },
+ {
+  "file": "t7_noise.wav",
+  "ok": true,
+  "checks": [
+   [
+    "нет ложных закономерностей",
+    true
+   ]
+  ],
+  "seconds": 0.4
+ },
+ {
+  "file": "t8_numbers.txt",
+  "ok": true,
+  "checks": [
+   [
+    "простые числа",
+    true
+   ]
+  ],
+  "seconds": 0.0
+ },
+ {
+  "file": "t9_numbers.txt",
+  "ok": true,
+  "checks": [
+   [
+    "константа mp/me",
+    true
+   ],
+   [
+    "константа 1/α",
+    true
+   ],
+   [
+    "константа π",
+    true
+   ],
+   [
+    "константа водорода",
+    true
+   ]
+  ],
+  "seconds": 0.0
+ },
+ {
+  "file": "t10_random.bin",
+  "ok": true,
+  "checks": [
+   [
+    "нет ложных закономерностей",
+    true
+   ]
+  ],
+  "seconds": 1.9
+ }
+]

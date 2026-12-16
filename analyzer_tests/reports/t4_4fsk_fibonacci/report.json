@@ -1,0 +1,1078 @@
+{
+ "source": "/tmp/claude-0/final3/analyzer_tests/signals/t4_4fsk_fibonacci.wav",
+ "notes": [
+  "WAV: 15360 отсчётов, 8000 Гц, вещественный",
+  "4-ичные символы развернуты в биты по 2 (старший первым) для поиска чисел и текста"
+ ],
+ "findings": [
+  {
+   "level": "сильная",
+   "topic": "спектр",
+   "text": "Главная компонента 1203.125 Гц, превышение над шумом 32.4 дБ, ширина 62.5 Гц. Занятая полоса 578.1…2718.8 Гц."
+  },
+  {
+   "level": "сильная",
+   "topic": "демодуляция",
+   "text": "Модуляция: 4-FSK; символьная скорость 100 символ/с; символов получено: 191."
+  },
+  {
+   "level": "сильная",
+   "topic": "числа",
+   "text": "При чтении потока 16-битными числами (сдвиг 0, старший бит первым) 23 чисел подряд — ряд «Фибоначчи», начиная с 1-го члена: [1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144] … (случайно ожидается 7.7e-105)."
+  },
+  {
+   "level": "информация",
+   "topic": "ограничение",
+   "text": "Расшифровать произвольный сигнал невозможно гарантированно: он может быть зашифрован, сжат, аналоговым или бессмысленным. Ниже — что удалось установить объективно, с оценкой вероятности случайного совпадения."
+  },
+  {
+   "level": "информация",
+   "topic": "энтропия",
+   "text": "Энтропия 1.677 из 2.000 бит/символ; учёт предыдущих символов почти не снижает её (1.420) — по коротким контекстам поток неотличим от случайного."
+  },
+  {
+   "level": "информация",
+   "topic": "энтропия",
+   "text": "Энтропия 0.848 из 1.000 бит/символ; учёт предыдущих символов почти не снижает её (0.707) — по коротким контекстам поток неотличим от случайного."
+  }
+ ],
+ "sections": {
+  "spectrum": {
+   "sample_rate": 8000.0,
+   "duration_s": 1.92,
+   "is_iq": false,
+   "peaks": [
+    {
+     "freq": 1203.125,
+     "snr_db": 32.41086959838867,
+     "bw_hz": 62.5,
+     "power": 0.0013312477385625243
+    },
+    {
+     "freq": 1500.0,
+     "snr_db": 25.330734252929688,
+     "bw_hz": 156.25,
+     "power": 0.0002607626374810934
+    },
+    {
+     "freq": 1796.875,
+     "snr_db": 23.577363967895508,
+     "bw_hz": 156.25,
+     "power": 0.00017414387548342347
+    },
+    {
+     "freq": 2093.75,
+     "snr_db": 22.586727142333984,
+     "bw_hz": 140.625,
+     "power": 0.00013862596824765205
+    },
+    {
+     "freq": 1656.25,
+     "snr_db": 12.117928504943848,
+     "bw_hz": 1203.125,
+     "power": 1.2444137610145845e-05
+    }
+   ],
+   "occupied_band_hz": [
+    578.125,
+    2718.75
+   ],
+   "drift_hz_per_s": 250.83814957186158,
+   "drift_r2": 0.19233331683246035,
+   "narrowband": false
+  },
+  "demodulation": {
+   "center_hz": 1648.4375,
+   "bandwidth_hz": 4166.666666666667,
+   "drift_compensated_hz_per_s": 0.0,
+   "baseband_rate": 8000.0,
+   "modulation": "4-FSK",
+   "baud": 100.0019729882169,
+   "levels": [
+    -448.21965682121294,
+    -148.5638023954823,
+    151.81318645942895,
+    451.44231937941083
+   ],
+   "alphabet": [
+    "f0",
+    "f1",
+    "f2",
+    "f3"
+   ],
+   "psk_line_snr_db": {
+    "1": 55.7,
+    "2": 50.2,
+    "4": 41.7,
+    "8": 35.3
+   },
+   "fsk_separation": 7.224037477349219,
+   "ask_separation": 0.0,
+   "baud_methods": {
+    "spectral_line": 400.0078919528676,
+    "spectral_line_snr_db": 23.749549909702896,
+    "run_lengths": 2558.5939394408983,
+    "run_lengths_coarse": 2557.6923076923076,
+    "run_lengths_fit": 0.23804921325775205,
+    "line_harmonic_m": 4
+   },
+   "notes": [
+    "FSK: уровни частоты разделились при сглаживании 6 отсч.",
+    "FSK: решение интегрированием по символу, фаза тактов 0.00 отсч., частоты тонов -448.2, -148.6, 151.8, 451.4 Гц"
+   ],
+   "symbols": 191
+  },
+  "demod": {
+   "length": 191,
+   "alphabet": [
+    "f0",
+    "f1",
+    "f2",
+    "f3"
+   ],
+   "counts": [
+    106,
+    37,
+    28,
+    20
+   ],
+   "entropy_bits_per_symbol": 1.6771,
+   "entropy_max": 2.0,
+   "block_entropies": [
+    1.6771,
+    3.2401,
+    4.6598
+   ],
+   "entropy_rate_estimates": [
+    1.6771,
+    1.563,
+    1.4197
+   ],
+   "compression": {
+    "zlib": 0.3874,
+    "zlib_перемешано": 0.4188,
+    "bz2": 0.4503,
+    "bz2_перемешано": 0.466,
+    "lzma": 0.733,
+    "lzma_перемешано": 0.8168
+   },
+   "autocorrelation": [
+    {
+     "lag": 23,
+     "match": 0.631,
+     "z": 6.8
+    },
+    {
+     "lag": 46,
+     "match": 0.5724,
+     "z": 4.8
+    },
+    {
+     "lag": 16,
+     "match": 0.5486,
+     "z": 4.7
+    },
+    {
+     "lag": 8,
+     "match": 0.5355,
+     "z": 4.4
+    },
+    {
+     "lag": 48,
+     "match": 0.5455,
+     "z": 4.1
+    },
+    {
+     "lag": 1,
+     "match": 0.5,
+     "z": 3.5
+    },
+    {
+     "lag": 40,
+     "match": 0.4901,
+     "z": 2.8
+    },
+    {
+     "lag": 32,
+     "match": 0.4843,
+     "z": 2.8
+    }
+   ],
+   "delimiters": [
+    {
+     "what": "серии символа 3 длиной ≥ 4",
+     "blocks": 2,
+     "common_lengths": [
+      [
+       178,
+       1
+      ],
+      [
+       9,
+       1
+      ]
+     ]
+    },
+    {
+     "what": "серии символа 1 длиной ≥ 4",
+     "blocks": 2,
+     "common_lengths": [
+      [
+       148,
+       1
+      ],
+      [
+       39,
+       1
+      ]
+     ]
+    }
+   ],
+   "number_streams": {
+    "длины серий символа 0": {
+     "count": 32,
+     "preview": [
+      7,
+      7,
+      7,
+      7,
+      6,
+      6,
+      7,
+      5,
+      5,
+      1,
+      5,
+      4,
+      4,
+      6,
+      3,
+      3,
+      1,
+      3,
+      2,
+      1
+     ],
+     "findings": []
+    },
+    "длины серий символа 1": {
+     "count": 27,
+     "preview": [
+      1,
+      1,
+      2,
+      1,
+      3,
+      1,
+      2,
+      1,
+      1,
+      1,
+      2,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      4,
+      1
+     ],
+     "findings": []
+    },
+    "длины серий символа 2": {
+     "count": 23,
+     "preview": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      2,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      2,
+      1,
+      2,
+      1,
+      3,
+      1,
+      1
+     ],
+     "findings": []
+    },
+    "длины серий символа 3": {
+     "count": 14,
+     "preview": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      2,
+      1,
+      2,
+      1,
+      1,
+      2,
+      4,
+      1
+     ],
+     "findings": []
+    }
+   },
+   "rasters": [],
+   "repair": {
+    "input_len": 191,
+    "final_len": 69,
+    "rules": 18,
+    "max_depth": 5,
+    "top_rules": [
+     {
+      "rule": 7,
+      "depth": 3,
+      "expansion_len": 6,
+      "uses_at_top": 4,
+      "expansion_preview": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rule": 5,
+      "depth": 2,
+      "expansion_len": 4,
+      "uses_at_top": 5,
+      "expansion_preview": [
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rule": 8,
+      "depth": 1,
+      "expansion_len": 2,
+      "uses_at_top": 8,
+      "expansion_preview": [
+       0,
+       2
+      ]
+     },
+     {
+      "rule": 16,
+      "depth": 5,
+      "expansion_len": 8,
+      "uses_at_top": 2,
+      "expansion_preview": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       1
+      ]
+     },
+     {
+      "rule": 12,
+      "depth": 4,
+      "expansion_len": 7,
+      "uses_at_top": 2,
+      "expansion_preview": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rule": 6,
+      "depth": 1,
+      "expansion_len": 2,
+      "uses_at_top": 5,
+      "expansion_preview": [
+       1,
+       1
+      ]
+     },
+     {
+      "rule": 9,
+      "depth": 1,
+      "expansion_len": 2,
+      "uses_at_top": 5,
+      "expansion_preview": [
+       1,
+       2
+      ]
+     },
+     {
+      "rule": 14,
+      "depth": 2,
+      "expansion_len": 3,
+      "uses_at_top": 3,
+      "expansion_preview": [
+       0,
+       1,
+       1
+      ]
+     },
+     {
+      "rule": 15,
+      "depth": 2,
+      "expansion_len": 3,
+      "uses_at_top": 3,
+      "expansion_preview": [
+       0,
+       1,
+       2
+      ]
+     },
+     {
+      "rule": 17,
+      "depth": 2,
+      "expansion_len": 4,
+      "uses_at_top": 2,
+      "expansion_preview": [
+       2,
+       1,
+       0,
+       0
+      ]
+     }
+    ]
+   },
+   "repair_shuffled": {
+    "final_len": 67,
+    "rules": 20,
+    "max_depth": 3
+   }
+  },
+  "demod_bits": {
+   "length": 382,
+   "alphabet": [
+    "0",
+    "1"
+   ],
+   "counts": [
+    277,
+    105
+   ],
+   "entropy_bits_per_symbol": 0.8484,
+   "entropy_max": 1.0,
+   "block_entropies": [
+    0.8484,
+    1.6866,
+    2.498,
+    3.2974,
+    4.0827,
+    4.8445,
+    5.551
+   ],
+   "entropy_rate_estimates": [
+    0.8484,
+    0.8382,
+    0.8114,
+    0.7994,
+    0.7853,
+    0.7618,
+    0.7065
+   ],
+   "compression": {
+    "zlib": 0.212,
+    "zlib_перемешано": 0.2304,
+    "bz2": 0.2801,
+    "bz2_перемешано": 0.2644,
+    "lzma": 0.356,
+    "lzma_перемешано": 0.377
+   },
+   "autocorrelation": [
+    {
+     "lag": 46,
+     "match": 0.7649,
+     "z": 6.1
+    },
+    {
+     "lag": 15,
+     "match": 0.7193,
+     "z": 4.6
+    },
+    {
+     "lag": 92,
+     "match": 0.7207,
+     "z": 4.2
+    },
+    {
+     "lag": 48,
+     "match": 0.7096,
+     "z": 4.0
+    },
+    {
+     "lag": 17,
+     "match": 0.7041,
+     "z": 4.0
+    },
+    {
+     "lag": 32,
+     "match": 0.7,
+     "z": 3.8
+    },
+    {
+     "lag": 96,
+     "match": 0.7063,
+     "z": 3.6
+    },
+    {
+     "lag": 29,
+     "match": 0.6884,
+     "z": 3.3
+    }
+   ],
+   "delimiters": [
+    {
+     "what": "серии символа 1 длиной ≥ 8",
+     "blocks": 2,
+     "common_lengths": [
+      [
+       356,
+       1
+      ],
+      [
+       18,
+       1
+      ]
+     ]
+    },
+    {
+     "what": "серии символа 0 длиной ≥ 14",
+     "blocks": 5,
+     "common_lengths": [
+      [
+       1,
+       3
+      ],
+      [
+       31,
+       1
+      ],
+      [
+       274,
+       1
+      ]
+     ]
+    },
+    {
+     "what": "серии символа 0 длиной ≥ 12",
+     "blocks": 8,
+     "common_lengths": [
+      [
+       1,
+       4
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       3,
+       1
+      ],
+      [
+       80,
+       1
+      ],
+      [
+       182,
+       1
+      ]
+     ]
+    }
+   ],
+   "number_streams": {
+    "длины серий символа 0": {
+     "count": 67,
+     "preview": [
+      15,
+      15,
+      14,
+      15,
+      13,
+      1,
+      12,
+      15,
+      1,
+      11,
+      1,
+      1,
+      10,
+      3,
+      11,
+      1,
+      9,
+      1,
+      2,
+      8
+     ],
+     "findings": []
+    },
+    "длины серий символа 1": {
+     "count": 66,
+     "preview": [
+      1,
+      1,
+      1,
+      2,
+      1,
+      1,
+      1,
+      2,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      2,
+      3,
+      1,
+      2,
+      1,
+      1
+     ],
+     "findings": []
+    },
+    "длины блоков (серии символа 0 длиной ≥ 14)": {
+     "count": 5,
+     "preview": [
+      1,
+      1,
+      1,
+      31,
+      274
+     ],
+     "findings": []
+    },
+    "блоки как двоичные числа (серии символа 0 длиной ≥ 14)": {
+     "count": 4,
+     "preview": [
+      1,
+      1,
+      1,
+      1610653697
+     ],
+     "findings": []
+    },
+    "длины блоков (серии символа 0 длиной ≥ 12)": {
+     "count": 8,
+     "preview": [
+      1,
+      1,
+      1,
+      2,
+      3,
+      1,
+      80,
+      182
+     ],
+     "findings": []
+    },
+    "блоки как двоичные числа (серии символа 0 длиной ≥ 12)": {
+     "count": 6,
+     "preview": [
+      1,
+      1,
+      1,
+      3,
+      5,
+      1
+     ],
+     "findings": []
+    }
+   },
+   "arithmetic_relations": [],
+   "rasters": [
+    {
+     "width": 46,
+     "height": 8,
+     "score": 0.7732919254658385,
+     "z": 6.300984389106619,
+     "why": "период автокорреляции",
+     "semiprime": false,
+     "exact": false,
+     "source": "весь поток",
+     "image": "demod_bits_raster_0_46x8.png"
+    },
+    {
+     "width": 48,
+     "height": 7,
+     "score": 0.7569444444444444,
+     "z": 5.392427050204074,
+     "why": "период автокорреляции",
+     "semiprime": false,
+     "exact": false,
+     "source": "весь поток",
+     "image": "demod_bits_raster_1_48x7.png"
+    },
+    {
+     "width": 15,
+     "height": 25,
+     "score": 0.7194444444444444,
+     "z": 4.5757138394852,
+     "why": "период автокорреляции",
+     "semiprime": false,
+     "exact": false,
+     "source": "весь поток",
+     "image": "demod_bits_raster_2_15x25.png"
+    },
+    {
+     "width": 46,
+     "height": 7,
+     "score": 0.7934782608695652,
+     "z": 5.8687433365718364,
+     "why": "период автокорреляции",
+     "semiprime": false,
+     "exact": false,
+     "source": "блок длиной 356",
+     "image": "demod_bits_raster_3_46x7.png"
+    },
+    {
+     "width": 92,
+     "height": 3,
+     "score": 0.8097826086956522,
+     "z": 5.247969600295705,
+     "why": "период автокорреляции",
+     "semiprime": false,
+     "exact": false,
+     "source": "блок длиной 356",
+     "image": "demod_bits_raster_4_92x3.png"
+    },
+    {
+     "width": 15,
+     "height": 23,
+     "score": 0.7515151515151515,
+     "z": 4.844948053574827,
+     "why": "период автокорреляции",
+     "semiprime": false,
+     "exact": false,
+     "source": "блок длиной 356",
+     "image": "demod_bits_raster_5_15x23.png"
+    }
+   ],
+   "word_lengths": [
+    {
+     "w": 5,
+     "offset": 0,
+     "H": 3.75,
+     "H_shuffled": 3.9908,
+     "gain_bits_per_word": 0.2409,
+     "gain_per_bit": 0.0482
+    },
+    {
+     "w": 4,
+     "offset": 0,
+     "H": 3.0691,
+     "H_shuffled": 3.2194,
+     "gain_bits_per_word": 0.1503,
+     "gain_per_bit": 0.0376
+    },
+    {
+     "w": 3,
+     "offset": 2,
+     "H": 2.4186,
+     "H_shuffled": 2.5021,
+     "gain_bits_per_word": 0.0835,
+     "gain_per_bit": 0.0278
+    },
+    {
+     "w": 2,
+     "offset": 0,
+     "H": 1.6771,
+     "H_shuffled": 1.693,
+     "gain_bits_per_word": 0.0159,
+     "gain_per_bit": 0.0079
+    }
+   ],
+   "text_candidates": [
+    {
+     "w": 8,
+     "offset": 1,
+     "msb_first": false,
+     "printable": 0.5531914893617021,
+     "letters": 0.2978723404255319,
+     "utf8": false,
+     "preview": "·@·@· ·`·P···X·T·\"·v·M···K@O #·m0^(··U,[·!Qz··V"
+    },
+    {
+     "w": 7,
+     "offset": 3,
+     "msb_first": true,
+     "printable": 0.5,
+     "letters": 0.3148148148148148,
+     "utf8": true,
+     "preview": "····@· ········h·*····p·d···: ·H·D·mAGPP` U··%,··^oxm$"
+    },
+    {
+     "w": 7,
+     "offset": 0,
+     "msb_first": true,
+     "printable": 0.5,
+     "letters": 0.2777777777777778,
+     "utf8": true,
+     "preview": "·· ······@·P· ···· ···n·,@···$·y··@=X·z····QS4UB\"Km··T"
+    }
+   ],
+   "constants_bits": [],
+   "numeric_words": [
+    {
+     "sequence": "Фибоначчи",
+     "w": 16,
+     "offset": 0,
+     "msb_first": true,
+     "run": 23,
+     "word_index": 0,
+     "term_index": 1,
+     "values": [
+      1,
+      1,
+      2,
+      3,
+      5,
+      8,
+      13,
+      21,
+      34,
+      55,
+      89,
+      144,
+      233,
+      377,
+      610,
+      987
+     ],
+     "words_total": 23,
+     "expected_by_chance": 7.712229760214763e-105
+    }
+   ],
+   "word_numbers": {
+    "w": 5,
+    "preview": [
+     0,
+     0,
+     0,
+     16,
+     0,
+     0,
+     8,
+     0,
+     0,
+     8,
+     0,
+     0,
+     6,
+     0,
+     0,
+     5,
+     0,
+     0,
+     4,
+     0
+    ],
+    "findings": []
+   },
+   "repair": {
+    "input_len": 382,
+    "final_len": 72,
+    "rules": 21,
+    "max_depth": 5,
+    "top_rules": [
+     {
+      "rule": 12,
+      "depth": 5,
+      "expansion_len": 16,
+      "uses_at_top": 4,
+      "expansion_preview": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       1
+      ]
+     },
+     {
+      "rule": 10,
+      "depth": 4,
+      "expansion_len": 12,
+      "uses_at_top": 4,
+      "expansion_preview": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rule": 5,
+      "depth": 3,
+      "expansion_len": 8,
+      "uses_at_top": 5,
+      "expansion_preview": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rule": 11,
+      "depth": 2,
+      "expansion_len": 4,
+      "uses_at_top": 6,
+      "expansion_preview": [
+       0,
+       1,
+       0,
+       1
+      ]
+     },
+     {
+      "rule": 15,
+      "depth": 3,
+      "expansion_len": 7,
+      "uses_at_top": 3,
+      "expansion_preview": [
+       0,
+       0,
+       0,
+       1,
+       1,
+       0,
+       1
+      ]
+     },
+     {
+      "rule": 3,
+      "depth": 2,
+      "expansion_len": 4,
+      "uses_at_top": 5,
+      "expansion_preview": [
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "rule": 7,
+      "depth": 2,
+      "expansion_len": 3,
+      "uses_at_top": 6,
+      "expansion_preview": [
+       1,
+       0,
+       1
+      ]
+     },
+     {
+      "rule": 19,
+      "depth": 4,
+      "expansion_len": 9,
+      "uses_at_top": 2,
+      "expansion_preview": [
+       0,
+       0,
+       0,
+       1,
+       1,
+       1,
+       1,
+       0,
+       1
+      ]
+     },
+     {
+      "rule": 13,
+      "depth": 3,
+      "expansion_len": 4,
+      "uses_at_top": 4,
+      "expansion_preview": [
+       1,
+       0,
+       0,
+       1
+      ]
+     },
+     {
+      "rule": 16,
+      "depth": 3,
+      "expansion_len": 7,
+      "uses_at_top": 2,
+      "expansion_preview": [
+       0,
+       0,
+       1,
+       0,
+       0,
+       0,
+       0
+      ]
+     }
+    ]
+   },
+   "repair_shuffled": {
+    "final_len": 71,
+    "rules": 25,
+    "max_depth": 5
+   }
+  }
+ },
+ "images": [
+  "spectrum.png",
+  "demod_symbols.png",
+  "demod_bits_symbols.png",
+  "demod_bits_raster_0_46x8.png",
+  "demod_bits_raster_1_48x7.png",
+  "demod_bits_raster_2_15x25.png",
+  "demod_bits_raster_3_46x7.png",
+  "demod_bits_raster_4_92x3.png",
+  "demod_bits_raster_5_15x23.png"
+ ]
+}
